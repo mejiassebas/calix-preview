@@ -93,8 +93,22 @@ footer{padding-top:72px;padding-bottom:72px}
 @media(max-width:700px){.grid,.products,.cols{grid-template-columns:1fr}.cols{gap:32px}.cta,.help,.legal{flex-direction:column;align-items:stretch}.cta .btn{width:100%}
 .nav .btn{display:none}.nav ul{gap:16px}.hero{min-height:0}.hc{padding:64px 20px}.eyebrow{font-size:14px}h1{font-size:46px;line-height:48px}.hbtns,.checks{margin-top:36px}
 .head h2{font-size:36px}.about h2{font-size:36px}.pad{padding-top:56px;padding-bottom:56px}form{padding:24px}form .half{grid-column:1/-1}}
+.burger,.nav .menu-wa{display:none}
+@media(max-width:700px){
+.nav{position:relative;flex-wrap:nowrap}
+.burger{display:flex;flex-direction:column;justify-content:center;gap:6px;width:44px;height:44px;padding:10px;background:none;border:0;cursor:pointer}
+.burger span{display:block;height:2px;background:#fff;transition:transform .2s,opacity .2s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+.nav nav{display:none;position:absolute;left:0;right:0;top:100%;z-index:20;background:#171b1d;padding:8px 20px 20px;border-top:1px solid #2c3235;box-shadow:0 12px 24px rgba(0,0,0,.4)}
+.nav nav.open{display:block}
+.nav ul{flex-direction:column;gap:0;font-size:16px}
+.nav ul a{display:block;padding:14px 0;border-bottom:1px solid #2c3235}
+.nav nav .menu-wa{display:flex;margin-top:16px;background:#eba432;color:#191d1f}
+}
 </style></head><body>
-<header class="nav dark w"><a class="logo" href="#inicio" aria-label="Lubricentro Calix"><img src="assets/logo.svg" alt="Calix" class="" style="" onerror="this.parentNode.classList.add('falta');this.remove()"></a><nav><ul><li><a href="#inicio">Inicio</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#productos">Productos</a></li><li><a href="#nosotros">Nosotros</a></li><li><a href="#contacto">Contacto</a></li></ul></nav><a class="btn gray" href="https://wa.me/56954404934?text=Hola%2C%20quiero%20cotizar" target="_blank" rel="noopener">Cotizar por WhatsApp</a></header>
+<header class="nav dark w"><a class="logo" href="#inicio" aria-label="Lubricentro Calix"><img src="assets/logo.svg" alt="Calix" class="" style="" onerror="this.parentNode.classList.add('falta');this.remove()"></a><button type="button" class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button><nav id="menu"><ul><li><a href="#inicio">Inicio</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#productos">Productos</a></li><li><a href="#nosotros">Nosotros</a></li><li><a href="#contacto">Contacto</a></li></ul><a class="btn menu-wa" href="https://wa.me/56954404934?text=Hola%2C%20quiero%20cotizar" target="_blank" rel="noopener">Cotizar por WhatsApp</a></nav><a class="btn gray" href="https://wa.me/56954404934?text=Hola%2C%20quiero%20cotizar" target="_blank" rel="noopener">Cotizar por WhatsApp</a></header>
 <main>
 <section class="hero" id="inicio"><div class="bg"><img src="assets/portada.png" alt="" class="" style="" onerror="this.parentNode.classList.add('falta');this.remove()"></div><div class="shade"></div><div class="hc">
 <p class="eyebrow"><span class="dash"><img src="assets/linea.svg" alt="" class="" style="" onerror="this.parentNode.classList.add('falta');this.remove()"></span>Lubricentro y servicios automotrices · Maipú</p>
@@ -123,6 +137,15 @@ footer{padding-top:72px;padding-bottom:72px}
 <div><h4>CONTACTO</h4><p>Maipú, Santiago de Chile</p><p>Horario por confirmar</p><a href="tel:+56954404934">+56 9 5440 4934</a></div></div>
 <div class="legal"><p>© 2026 LubricentroCalix. Todos los derechos reservados.</p><p>Productos y precios referenciales.</p></div></footer>
 <a class="float" aria-label="Escribir por WhatsApp" href="https://wa.me/56954404934?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n" target="_blank" rel="noopener"><span class="ico"><img src="assets/whatsapp.svg" alt="" class="" style="" onerror="this.parentNode.classList.add('falta');this.remove()"></span>WhatsApp</a>
+<script>
+(function(){
+  var b=document.querySelector('.burger'),m=document.getElementById('menu');
+  function set(o){m.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú')}
+  b.onclick=function(){set(!m.classList.contains('open'))};
+  m.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
+})();
+</script>
 <script>
 document.querySelectorAll('.tabs button').forEach(function(b){b.onclick=function(){
   document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
