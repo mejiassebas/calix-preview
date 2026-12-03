@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es-CL"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lubricentro Calix · Maipú</title>
+<meta name="description" content="Lubricantes, aceites y servicios de mantención automotriz en Maipú.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500&family=Rajdhani:wght@700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:#191d1f;background:#fff;line-height:1.45}
+a{color:inherit;text-decoration:none}
+img{max-width:none;display:block}
+.w{padding-left:max(20px,calc((100% - 1296px)/2));padding-right:max(20px,calc((100% - 1296px)/2))}
+section{scroll-margin-top:0}
+.dark{background:#171b1d;color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:20px;padding-bottom:20px}
+.logo{width:110px;height:32px}.logo img{width:100%;height:100%}
+.logo.falta::after{content:"CALIX";font-weight:700;font-size:24px;color:#fff}
+.nav ul{display:flex;gap:30px;list-style:none;font-size:14px;font-weight:500;color:#c1c4c7;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:20px;font-weight:700;font-size:15px;text-align:center;border:0;cursor:pointer;font-family:inherit}
+.amber{background:#eba432;color:#191d1f}.gray{background:#282c30;color:#fff}
+.btn:hover,.hbtn:hover{filter:brightness(1.12)}
+.hero{position:relative;min-height:780px;overflow:hidden;background:#000;color:#fff;font-family:Montserrat,sans-serif;font-weight:500}
+.bg{position:absolute;inset:0;overflow:hidden}.bg>img{position:absolute;height:191.45%;left:-.02%;top:-31.62%;width:155.56%}
+.shade{position:absolute;inset:0;background:linear-gradient(193.41deg,rgba(0,0,0,.5) 19.114%,#000 68.134%)}
+.hc{position:relative;padding:141px 20px 80px max(20px,calc((100% - 1192px)/2))}
+.eyebrow{font-size:24px;text-transform:uppercase;display:flex;gap:8px;align-items:center}
+.dash{width:23px;height:8px;flex:none}.dash img{width:100%;height:100%}.dash.falta{background:#f59e0b;height:3px}
+h1{font:700 72px/71px Rajdhani,sans-serif;max-width:966px;margin-top:28px}
+.lead{font-size:18px;max-width:720px;margin-top:29px;line-height:1.25}
+.hbtns{display:flex;gap:20px;flex-wrap:wrap;margin-top:75px}
+.hbtn{display:flex;align-items:center;gap:10px;padding:16px 24px;font-size:18px}
+.ico{width:24px;height:24px;flex:none}.ico img{width:100%;height:100%}
+.checks{display:flex;gap:24px;flex-wrap:wrap;margin-top:64px;list-style:none;font-size:18px}
+.checks li{display:flex;gap:8px;align-items:center}
+.ico.check.falta::after{content:"✓";color:#f59e0b}
+.pad{padding-top:88px;padding-bottom:88px}
+.kicker{font-size:12px;font-weight:700;color:#767d85;text-transform:uppercase}
+.head{display:flex;gap:32px;line-height:1.35;padding-bottom:48px}
+.head h2{flex:0 0 760px;font-size:52px}.head h2 span,.about em{display:block;color:#eba432;font-style:normal}
+.head p{flex:1;font-size:18px;color:#767d85}
+.grid{display:grid;grid-template-columns:repeat(3,1fr)}
+.card{background:#fff;border:1px solid #dadddf;padding:32px;display:flex;flex-direction:column;gap:20px}
+.card:hover{border-color:#eba432}
+.top{display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:#757c84}
+.sico{width:48px;height:48px;position:relative;overflow:hidden}.sico img,.ph img{position:absolute}
+.sico.falta{background:#eba432}
+.card h3{font-size:23px}.card p{color:#757c84;font-size:16px;flex:1}.card b{font-size:13px}
+.tabs{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:48px}
+.tabs button{width:130px;padding:12px;text-align:left;border:0;background:#24292c;color:#c2c5c8;font:700 13px Inter,sans-serif;cursor:pointer}
+.tabs button[aria-pressed=true]{background:#eba432;color:#191d1f}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.prod{background:#fff;color:#191d1f;display:flex;flex-direction:column}
+.prod[hidden],#empty[hidden]{display:none}
+.ph{height:284px;position:relative;overflow:hidden}
+.det{padding:24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.brand{font-size:11px;font-weight:700;color:#99681d}.det h3{font-size:23px;flex:1}
+.meta{font-size:14px;color:#757c84}.fmt{display:flex;justify-content:space-between;max-width:190px;font-size:13px;color:#757c84}
+.ref{font-size:11px;color:#757c84}.price{font-size:26px;font-weight:700}
+#empty{padding:48px 0;color:#d5d8da}
+.help{display:flex;gap:24px;align-items:center;justify-content:space-between;background:#252a2e;padding:24px;margin-top:48px;color:#d5d8da}
+.products-s .head{padding:48px 0}.products-s .head h2{color:#fff}.products-s .head p,.products-s .kicker{color:#a6abb0}
+.brands{padding-top:40px;padding-bottom:40px}.brands p{font-size:11px;font-weight:700;color:#767d85;margin-bottom:48px}
+.brands ul{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;list-style:none;font-size:21px;font-weight:700;color:#737a80}
+.about{display:grid;grid-template-columns:576fr 624fr;gap:96px;align-items:start}
+.photo{aspect-ratio:576/514;position:relative;overflow:hidden}.photo img{position:absolute}
+.near{background:#171b1d;color:#fff;padding:24px;display:flex;flex-direction:column;gap:8px}
+.near small{font-size:11px;color:#a5abb0}.near strong{font-size:24px}
+.about-t{display:flex;flex-direction:column;gap:24px}
+.about h2{font-size:48px}.about .big{font-size:22px;font-weight:600}.about .txt{font-size:18px;color:#767d85}
+.about ul{list-style:none;display:flex;flex-direction:column;gap:24px;font-weight:600;color:#555d63}
+.about li::before{content:"✓  ";white-space:pre}
+.cta{display:flex;gap:48px;align-items:center;justify-content:space-between;background:#252a2e;color:#fff;padding-top:64px;padding-bottom:64px}
+.cta div{display:flex;flex-direction:column;gap:12px}.cta small{font-size:11px;font-weight:700;color:#eba432}
+.cta h2{font-size:36px;font-weight:400}.cta p{color:#b8bdc1}.cta .btn{width:280px;flex:none}
+.soft{background:#f5f5f4}
+.contact .head{padding:48px 0}.contact .head h2{flex:1}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+.map{height:300px;position:relative;background:#282d31}.map img{width:100%;height:100%;object-fit:cover}
+.local{background:#171b1d;color:#c4c8cb;padding:32px;display:flex;flex-direction:column;gap:16px;font-size:14px}
+.local small{color:#eba432;font-weight:700;font-size:11px}.local strong{font-size:22px;color:#fff}
+form{background:#fff;padding:40px;display:grid;grid-template-columns:1fr 1fr;gap:24px 16px}
+form>*{grid-column:1/-1}form .half{grid-column:span 1}
+form small{font-size:11px;font-weight:700;color:#99681d}form h3{font-size:32px;font-weight:400}
+label{display:flex;flex-direction:column;gap:10px;font-size:12px;font-weight:700;color:#535a60;text-transform:uppercase;min-width:0}
+input,select,textarea{width:100%;padding:16px;border:1px solid #dadddf;background:#fafafa;font:400 15px Inter,sans-serif;color:#191d1f;border-radius:0}
+textarea{min-height:120px;resize:vertical}
+footer{padding-top:72px;padding-bottom:72px}
+.cols{display:grid;grid-template-columns:380fr 240fr 240fr 240fr;gap:64px;font-size:14px;color:#b1b7bb}
+.cols>div{display:flex;flex-direction:column;gap:14px;align-items:flex-start}.cols h4{color:#eba432;font-size:11px;font-weight:500}
+.legal{display:flex;gap:16px;margin-top:48px;font-size:11px;color:#979fa5}.legal p{flex:1}
+.float{position:fixed;right:20px;bottom:20px;z-index:9;display:flex;align-items:center;gap:10px;padding:14px 20px;border-radius:40px;background:#25d366;color:#08351a;font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+@media(max-width:1100px){.grid,.products{grid-template-columns:repeat(2,1fr)}.about,.two{grid-template-columns:1fr;gap:40px}.cols{grid-template-columns:1fr 1fr}.head{flex-direction:column}.head h2{flex:none!important}}
+@media(max-width:700px){.grid,.products,.cols{grid-template-columns:1fr}.cols{gap:32px}.cta,.help,.legal{flex-direction:column;align-items:stretch}.cta .btn{width:100%}
+.nav .btn{display:none}.nav ul{gap:16px}.hero{min-height:0}.hc{padding:64px 20px}.eyebrow{font-size:14px}h1{font-size:46px;line-height:48px}.hbtns,.checks{margin-top:36px}
+.head h2{font-size:36px}.about h2{font-size:36px}.pad{padding-top:56px;padding-bottom:56px}form{padding:24px}form .half{grid-column:1/-1}}
+</style></head><body>
+<header class="nav dark w"><a class="logo" href="#inicio" aria-label="Lubricentro Calix"><img src="assets/logo.svg" alt="Calix" class="" style="" onerror="this.parentNode.classList.add('falta');this.remove()"></a><nav><ul><li><a href="#inicio">Inicio</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#productos">Productos</a></li><li><a href="#nosotros">Nosotros</a></li><li><a href="#contacto">Contacto</a></li></ul></nav><a class="btn gray" href="https://wa.me/56954404934?text=Hola%2C%20quiero%20cotizar" target="_blank" rel="noopener">Cotizar por WhatsApp</a></header>
+<main>
+<section class="hero" id="inicio"><div class="bg"><img src="assets/portada.png" alt="" class="" style="" onerror="this.parentNode.classList.add('falta');this.remove()"></div><div class="shade"></div><div class="hc">
+<p class="eyebrow"><span class="dash"><img src="assets/linea.svg" alt="" class="" style="" onerror="this.parentNode.classList.add('falta');this.remove()"></span>Lubricentro y servicios automotrices · Maipú</p>
+<h1>El cuidado de tu vehículo comienza aquí.</h1>
+<p class="lead">Lubricantes, aceites y productos automotrices de calidad, junto a servicios de mantención para que tu vehículo esté siempre en las mejores condiciones.</p>
+<div class="hbtns"><a class="hbtn" href="#servicios" style="background:#f59e0b;color:#000">Conocer nuestros servicios</a><a class="hbtn" style="background:rgba(255,255,255,.1)" href="https://wa.me/56954404934?text=Hola%2C%20quiero%20cotizar" target="_blank" rel="noopener"><span class="ico"><img src="assets/whatsapp.svg" alt="" class="" style="" onerror="this.parentNode.classList.add('falta');this.remove()"></span>Cotizar por Whatsapp</a></div>
+<ul class="checks"><li><span class="ico check"><img src="assets/check.svg" alt="" class="" style="" onerror="this.parentNode.classList.add('falta');this.remove()"></span>Atención personalizada</li><li><span class="ico check"><img src="assets/check.svg" alt="" class="" style="" onerror="this.parentNode.classList.add('falta');this.remove()"></span>Productos de calidad</li><li><span class="ico check"><img src="assets/check.svg" alt="" class="" style="" onerror="this.parentNode.classList.add('falta');this.remove()"></span>Ubicados en Maipú</li></ul></div></section>
+<section class="soft pad w" id="servicios"><p class="kicker">—&nbsp; Servicios especializados</p><div class="head"><h2>Todo lo que tu vehículo<span>necesita.</span></h2><p>Soluciones claras y atención dedicada para mantener tu vehículo en óptimas condiciones.</p></div><div class="grid"><a class="card" href="https://wa.me/56954404934?text=Hola%2C%20quiero%20consultar%20por%20el%20servicio%3A%20Cambio%20de%20aceite" target="_blank" rel="noopener"><div class="top"><span class="sico"><img src="assets/icono-sprite.png" alt="" class="" style="height:1355.93%;left:-111.86%;top:-564.41%;width:2189.83%" onerror="this.parentNode.classList.add('falta');this.remove()"></span><span>01</span></div><h3>Cambio de aceite</h3><p>Renovamos el lubricante de tu motor según sus requerimientos y uso.</p><b>CONSULTAR SERVICIO&nbsp; →</b></a><a class="card" href="https://wa.me/56954404934?text=Hola%2C%20quiero%20consultar%20por%20el%20servicio%3A%20Cambio%20de%20filtros" target="_blank" rel="noopener"><div class="top"><span class="sico"><img src="assets/icono-sprite.png" alt="" class="" style="height:1355.93%;left:-810.17%;top:-564.41%;width:2189.83%" onerror="this.parentNode.classList.add('falta');this.remove()"></span><span>02</span></div><h3>Cambio de filtros</h3><p>Reemplazo de filtros de aceite y aire para un rendimiento más limpio.</p><b>CONSULTAR SERVICIO&nbsp; →</b></a><a class="card" href="https://wa.me/56954404934?text=Hola%2C%20quiero%20consultar%20por%20el%20servicio%3A%20Mantenci%C3%B3n%20preventiva" target="_blank" rel="noopener"><div class="top"><span class="sico"><img src="assets/icono-sprite.png" alt="" class="" style="height:1355.93%;left:-1508.47%;top:-564.41%;width:2189.83%" onerror="this.parentNode.classList.add('falta');this.remove()"></span><span>03</span></div><h3>Mantención preventiva</h3><p>Revisiones esenciales para anticiparte a fallas y cuidar tu vehículo.</p><b>CONSULTAR SERVICIO&nbsp; →</b></a><a class="card" href="https://wa.me/56954404934?text=Hola%2C%20quiero%20consultar%20por%20el%20servicio%3A%20Revisi%C3%B3n%20de%20niveles" target="_blank" rel="noopener"><div class="top"><span class="sico"><img src="assets/icono-sprite.png" alt="" class="" style="height:1355.93%;left:-111.86%;top:-1174.58%;width:2189.83%" onerror="this.parentNode.classList.add('falta');this.remove()"></span><span>04</span></div><h3>Revisión de niveles</h3><p>Revisamos los niveles de los fluidos esenciales de tu vehículo.</p><b>CONSULTAR SERVICIO&nbsp; →</b></a><a class="card" href="https://wa.me/56954404934?text=Hola%2C%20quiero%20consultar%20por%20el%20servicio%3A%20Lubricaci%C3%B3n%20automotriz" target="_blank" rel="noopener"><div class="top"><span class="sico"><img src="assets/foto-mecanico.png" alt="" class="" style="height:2132.5%;left:-2747.5%;top:-1307.5%;width:3535%" onerror="this.parentNode.classList.add('falta');this.remove()"></span><span>05</span></div><h3>Lubricación automotriz</h3><p>Cuidado y lubricación para el buen funcionamiento de tu automóvil.</p><b>CONSULTAR SERVICIO&nbsp; →</b></a><a class="card" href="https://wa.me/56954404934?text=Hola%2C%20quiero%20consultar%20por%20el%20servicio%3A%20Asesor%C3%ADa%20en%20productos" target="_blank" rel="noopener"><div class="top"><span class="sico"><img src="assets/icono-sprite.png" alt="" class="" style="height:1355.93%;left:-1508.47%;top:-1174.58%;width:2189.83%" onerror="this.parentNode.classList.add('falta');this.remove()"></span><span>06</span></div><h3>Asesoría en productos</h3><p>Te orientamos para elegir el producto adecuado para tu vehículo.</p><b>CONSULTAR SERVICIO&nbsp; →</b></a></div></section>
+<section class="dark pad w products-s" id="productos"><p class="kicker">—&nbsp; Catálogo destacado</p><div class="head"><h2>Productos para cuidar<span>tu motor.</span></h2><p>Alternativas seleccionadas de lubricantes y productos automotrices para distintas necesidades.</p></div>
+<div class="tabs"><button type="button" aria-pressed="true">Todos</button><button type="button" aria-pressed="false">Motor</button><button type="button" aria-pressed="false">Sintéticos</button><button type="button" aria-pressed="false">Fluidos</button><button type="button" aria-pressed="false">Aditivos</button><button type="button" aria-pressed="false">Filtros</button></div><div class="products"><a class="prod" data-cat="Motor Sintéticos" href="https://wa.me/56954404934?text=Hola%2C%20quiero%20consultar%20por%20Shell%20Helix%20Ultra%20Pro%20Ag%205W30%204%20Litros%20%28%2455.791%29" target="_blank" rel="noopener"><div class="ph"><img src="assets/producto-1.png" alt="Shell Helix Ultra Pro Ag 5W30 4 Litros" class="" style="height:89.1%;left:19.35%;top:5.45%;width:61.29%" onerror="this.parentNode.classList.add('falta');this.remove()"></div><div class="det"><span class="brand">MOBIL</span><h3>Shell Helix Ultra Pro Ag 5W30 4 Litros</h3><p class="meta">5W-30 · Full Sintético</p><p class="fmt"><span>Formato</span><span>4L</span></p><p class="ref">Precio referencial</p><p class="price">$55.791&nbsp; ↗</p></div></a><a class="prod" data-cat="Motor Sintéticos" href="https://wa.me/56954404934?text=Hola%2C%20quiero%20consultar%20por%20Shell%20Helix%20Hx8%20Ect%205w30%205%20Litros%20%28%2455.990%29" target="_blank" rel="noopener"><div class="ph"><img src="assets/producto-2.png" alt="Shell Helix Hx8 Ect 5w30 5 Litros" class="" style="height:81.54%;left:21.61%;top:9.23%;width:56.77%" onerror="this.parentNode.classList.add('falta');this.remove()"></div><div class="det"><span class="brand">SHELL</span><h3>Shell Helix Hx8 Ect 5w30 5 Litros</h3><p class="meta">5W-30 · Sintético</p><p class="fmt"><span>Formato</span><span>4L</span></p><p class="ref">Precio referencial</p><p class="price">$55.990&nbsp; ↗</p></div></a><a class="prod" data-cat="Motor Sintéticos" href="https://wa.me/56954404934?text=Hola%2C%20quiero%20consultar%20por%20Shell%20Helix%20Hx7%2010W-40%204L%20%28%2429.990%29" target="_blank" rel="noopener"><div class="ph"><img src="assets/producto-3.png" alt="Shell Helix Hx7 10W-40 4L" class="" style="height:79.22%;left:21.29%;top:12.15%;width:57.42%" onerror="this.parentNode.classList.add('falta');this.remove()"></div><div class="det"><span class="brand">CASTROL</span><h3>Shell Helix Hx7 10W-40 4L</h3><p class="meta">5W-30 · Sintético</p><p class="fmt"><span>Formato</span><span>4L</span></p><p class="ref">Precio referencial</p><p class="price">$29.990&nbsp; ↗</p></div></a><a class="prod" data-cat="Motor Sintéticos" href="https://wa.me/56954404934?text=Hola%2C%20quiero%20consultar%20por%20Shell%20Helix%20Hx7%20Sp%2010W-40%20Pack%208L%20%28%2456.990%29" target="_blank" rel="noopener"><div class="ph"><img src="assets/producto-4.png" alt="Shell Helix Hx7 Sp 10W-40 Pack 8L" class="" style="height:78.51%;left:12.03%;top:11.62%;width:76.17%" onerror="this.parentNode.classList.add('falta');this.remove()"></div><div class="det"><span class="brand">SHELL</span><h3>Shell Helix Hx7 Sp 10W-40 Pack 8L</h3><p class="meta"><strong>10w-40</strong> · Sintético</p><p class="fmt"><span>Formato</span><span>5L</span></p><p class="ref">Precio referencial</p><p class="price">$56.990&nbsp; ↗</p></div></a></div><p id="empty" hidden>Consulta la disponibilidad de esta categoría por WhatsApp.</p>
+<div class="help"><p>¿No sabes cuál elegir? Indícanos marca, modelo y año de tu vehículo para orientarte.</p><a class="btn gray" href="https://wa.me/56954404934?text=Hola%2C%20necesito%20asesor%C3%ADa.%20Mi%20veh%C3%ADculo%20es%20%28marca%2C%20modelo%20y%20a%C3%B1o%29%3A%20" target="_blank" rel="noopener">PEDIR ASESORÍA&nbsp; →</a></div></section>
+<section class="brands w"><p>MARCAS QUE TRABAJAMOS</p><ul><li>MOBIL</li><li>SHELL</li><li>Castrol</li><li>MOTUL</li><li>LIQUI MOLY</li><li>TOTALENERGIES</li></ul></section>
+<section class="pad w" id="nosotros"><div class="about"><div><div class="photo"><img src="assets/foto-mecanico.png" alt="Mecánico trabajando en el motor" class="" style="height:160.94%;left:-5.05%;top:-7.17%;width:238.05%" onerror="this.parentNode.classList.add('falta');this.remove()"></div><div class="near"><small>ATENCIÓN</small><strong>local y cercana</strong><small>MAIPÚ · SANTIAGO</small></div></div>
+<div class="about-t"><p class="kicker">—&nbsp; Quiénes somos</p><h2>Tu lubricentro de confianza <em>en Maipú.</em></h2><p class="big">Creemos que mantener tu vehículo en buen estado no tiene por qué ser complicado.</p><p class="txt">Queremos ofrecerte productos de calidad, orientación personalizada y servicios pensados para el cuidado de tu automóvil.</p><ul><li>Atención cercana</li><li>Asesoría personalizada</li><li>Productos seleccionados</li><li>Compromiso con cada cliente</li></ul><a class="btn" href="#contacto" style="align-self:flex-start">CONOCE DÓNDE ESTAMOS&nbsp; →</a></div></div></section>
+<section class="cta w"><div><small>TE AYUDAMOS A ELEGIR</small><h2>¿Buscas el lubricante ideal para tu vehículo?</h2><p>Escríbenos y te ayudamos a encontrar el producto adecuado.</p></div><a class="btn amber" href="https://wa.me/56954404934?text=Hola%2C%20busco%20el%20lubricante%20ideal%20para%20mi%20veh%C3%ADculo" target="_blank" rel="noopener">Hablar por WhatsApp</a></section>
+<section class="soft pad w contact" id="contacto"><p class="kicker">—&nbsp; Visítanos o escríbenos</p><div class="head"><h2>Estamos en Maipú.</h2><p>Cuéntanos qué necesita tu vehículo. Te responderemos a la brevedad.</p></div>
+<div class="two"><div><div class="map"><img src="assets/mapa.png" alt="Mapa de ubicación en Maipú" class="" style="" onerror="this.parentNode.classList.add('falta');this.remove()"></div><div class="local"><small>UBICACIÓN</small><strong>Maipú, Santiago de Chile</strong><p>Dirección exacta próximamente</p><p>DIRECCIÓN<br>Por confirmar, Maipú</p><p>HORARIO DE ATENCIÓN<br>Horario por confirmar</p><p>TELÉFONO Y WHATSAPP<br><a href="https://wa.me/56954404934?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n" target="_blank" rel="noopener">+56 9 5440 4934</a></p></div></div>
+<form id="form"><small>ENVÍANOS UN MENSAJE</small><h3>¿En qué podemos ayudarte?</h3>
+<label class="half">Nombre<input name="nombre" placeholder="Tu nombre" required></label><label class="half">Teléfono<input name="telefono" type="tel" placeholder="+56 9 0000 0000"></label>
+<label>Tipo de consulta<select name="tipo" required><option value="">Selecciona una opción</option><option>Productos</option><option>Servicios</option><option>Asesoría</option><option>Otra consulta</option></select></label>
+<label>Mensaje<textarea name="mensaje" placeholder="Cuéntanos qué necesitas…" required></textarea></label>
+<button class="btn amber">Enviar consulta&nbsp; →</button></form></div></section>
+</main>
+<footer class="dark w"><div class="cols"><div><a class="logo" href="#inicio" aria-label="Lubricentro Calix"><img src="assets/logo.svg" alt="Calix" class="" style="" onerror="this.parentNode.classList.add('falta');this.remove()"></a><p>Productos y servicios para el cuidado de tu vehículo, con atención cercana en Maipú.</p><a style="color:#eba432;font-weight:700;font-size:12px" href="https://wa.me/56954404934?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n" target="_blank" rel="noopener">ESCRÍBENOS POR WHATSAPP&nbsp; ↗</a></div>
+<div><h4>NAVEGACIÓN</h4><a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#productos">Productos</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></div><div><h4>SERVICIOS</h4><a href="#servicios">Cambio de aceite</a><a href="#servicios">Cambio de filtros</a><a href="#servicios">Mantención preventiva</a><a href="#servicios">Revisión de niveles</a></div>
+<div><h4>CONTACTO</h4><p>Maipú, Santiago de Chile</p><p>Horario por confirmar</p><a href="tel:+56954404934">+56 9 5440 4934</a></div></div>
+<div class="legal"><p>© 2026 LubricentroCalix. Todos los derechos reservados.</p><p>Productos y precios referenciales.</p></div></footer>
+<a class="float" aria-label="Escribir por WhatsApp" href="https://wa.me/56954404934?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n" target="_blank" rel="noopener"><span class="ico"><img src="assets/whatsapp.svg" alt="" class="" style="" onerror="this.parentNode.classList.add('falta');this.remove()"></span>WhatsApp</a>
+<script>
+document.querySelectorAll('.tabs button').forEach(function(b){b.onclick=function(){
+  document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+  var c=b.textContent,n=0;
+  document.querySelectorAll('.prod').forEach(function(p){var ok=c==='Todos'||p.dataset.cat.split(' ').indexOf(c)>-1;p.hidden=!ok;if(ok)n++});
+  document.getElementById('empty').hidden=n>0;
+}});
+document.getElementById('form').onsubmit=function(e){
+  e.preventDefault();var f=e.target.elements;
+  var t='Hola, soy '+f.nombre.value+'.\nConsulta: '+f.tipo.value+'\n'+f.mensaje.value+(f.telefono.value?'\nMi teléfono: '+f.telefono.value:'');
+  window.open('https://wa.me/56954404934?text='+encodeURIComponent(t),'_blank','noopener');
+};
+</script></body></html>
